@@ -1,0 +1,3 @@
+Für die Nacharbeit haben wir unsere (erste) calcTicksAllowed Methode verbessert, und das Lesen und Schreiben beim Synchronisieren im Patch auf eine Implementierung umgestellt, die keine zusätzlichen Threads verwendet. Hierzu haben wir auch die Hilfsklasse PatchWait angelegt, die es einem Patch erlaubt lokal (also nicht in einem seiner Personen-Übertragung-Monitore) zu warten, falls dieser von einem seiner Monitore gerade noch nicht lesen/schreiben kann. Zusätzlich wurde die extendStatistics() Methode in Patch ein wenig beschleunigt, indem wir nicht 4 Streams anlegen für ein Query-Rectangle in dem wir keine Personen haben, sondern nur einen.
+
+Die Wiki Seiten vom Patch und von den Monitoren wurden entsprechend aktualisiert.
